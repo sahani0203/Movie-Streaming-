@@ -1,0 +1,52 @@
+body{
+  background-color:rgb(108, 92, 122);
+}
+
+.logo-size{
+  height: 80px;
+}
+.font-size-12{
+  font-size: 12px;
+}
+.heading{
+  font-size: 45px;
+}
+.input-field{
+  outline: none;
+  height: 50px;
+  font-size: 20px;
+  border-radius:3px;
+  color:rgb(15, 15, 15);
+  background-color: #8e50fd;
+  color:white;
+}
+.input-field::placeholder{
+  color:white;
+}
+.Search-button{
+  border-radius: 3px;
+  font-size: 20px;
+  color:black;
+  background-color: #8e50fd;
+}
+.Movie-card{
+  height:280px;
+  width:auto;
+
+}
+.card-bg{
+  background-color:rgb(74, 7, 74) ;
+}
+.heading-color{
+  color:blanchedalmond;
+}
+.single-poster{
+  height:450px;
+}
+.text-gray{
+  color:grey;
+  font-weight:500;
+}
+.text-yellow{
+  color:yellow;
+}
